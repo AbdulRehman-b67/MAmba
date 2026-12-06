@@ -1,0 +1,13 @@
+category_id,category_name,category_code,primary_platform,avg_hourly_rate_usd,avg_fixed_budget_usd,demand_level,top_client_region,active_freelancers_estimate,avg_project_duration_days
+1,Web & Mobile Development,DEV,Upwork,55.0,1200.0,High,North America,450000,30
+2,AI & Machine Learning Engineering,AIML,Upwork,75.0,2500.0,Very High,North America,120000,45
+3,Graphic Design & Branding,DSGN,Fiverr,35.0,250.0,High,Europe,620000,7
+4,UI/UX & Product Design,UIUX,Toptal,65.0,1800.0,High,North America,190000,21
+5,SEO & Digital Marketing,MKTG,Upwork,40.0,600.0,Medium,Europe,380000,30
+6,Content Writing & Copywriting,WRIT,Fiverr,30.0,150.0,Medium,North America,540000,5
+7,Video Editing & Animation,VID,Fiverr,42.0,350.0,High,Global,310000,10
+8,Data Science & Analytics,DATA,Upwork,60.0,1400.0,High,North America,210000,25
+9,Virtual Assistance & Admin Support,VA,Upwork,20.0,300.0,High,North America,710000,60
+10,Cloud & DevOps Engineering,CLD,Toptal,80.0,3000.0,Very High,North America,95000,40
+11,Cybersecurity & Compliance,SEC,Upwork,85.0,3200.0,High,Europe,75000,35
+12,Accounting & Financial Consulting,FIN,Upwork,50.0,800.0,Medium,North America,160000,30
